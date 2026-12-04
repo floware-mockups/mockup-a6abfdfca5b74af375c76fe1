@@ -67,6 +67,30 @@
           "Pianificazione",
           "Completata",
           "Integration Team Lumo"
+        ],
+        [
+          "Riunione mensile con i Responsabili",
+          "15/12/2026",
+          "Pianificata",
+          "Responsabili"
+        ],
+        [
+          "Riunione mensile con i Responsabili",
+          "15/01/2027",
+          "Pianificata",
+          "Responsabili"
+        ],
+        [
+          "Riunione mensile con i Responsabili",
+          "15/02/2027",
+          "Pianificata",
+          "Responsabili"
+        ],
+        [
+          "Riunione mensile con i Responsabili",
+          "15/03/2027",
+          "Pianificata",
+          "Responsabili"
         ]
       ],
       "form": [
@@ -790,6 +814,424 @@
         "Scheda competenze",
         "Collegamento alla programmazione"
       ]
+    },
+    {
+      "id": "sottofasi-assegnazioni",
+      "title": "Sottofasi e assegnazioni",
+      "description": "Regola di assegnazione: complessità alta = Responsabile; media = Istruttore con validazione del Responsabile; bassa = Istruttore.",
+      "metrics": [
+        {
+          "label": "Sottofasi censite",
+          "value": "8"
+        },
+        {
+          "label": "Da validare",
+          "value": "2"
+        },
+        {
+          "label": "Completate",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Fase",
+        "Sottosezione PIAO",
+        "Sottofase",
+        "Tipo",
+        "Complessità del dato",
+        "Assegnatario",
+        "Settore",
+        "Scadenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "2 Contesto e OVPT",
+          "2.1 Valore pubblico territoriale",
+          "Raccolta indicatori territoriali",
+          "Raccolta dati",
+          "Media",
+          "Istruttore",
+          "Settore Vela",
+          "20/03/2026",
+          "In lavorazione"
+        ],
+        [
+          "2 Contesto e OVPT",
+          "2.1 Valore pubblico territoriale",
+          "Analisi dei bisogni del territorio",
+          "Analisi dati",
+          "Alta",
+          "Responsabile",
+          "Unità Nubi",
+          "27/03/2026",
+          "Da avviare"
+        ],
+        [
+          "2 Sottosezioni",
+          "2.2 Performance",
+          "Proposta degli obiettivi e degli indicatori",
+          "Proposta contenuti",
+          "Media",
+          "Istruttore",
+          "Settore Riva",
+          "03/04/2026",
+          "Da validare"
+        ],
+        [
+          "2 Sottosezioni",
+          "2.3 Rischi e trasparenza",
+          "Redazione della mappatura dei rischi",
+          "Redazione bozza",
+          "Alta",
+          "Responsabile",
+          "Unità Lume",
+          "10/04/2026",
+          "In lavorazione"
+        ],
+        [
+          "3 Organizzazione",
+          "3.1 Organizzazione",
+          "Verifica dei contenuti organizzativi",
+          "Verifica",
+          "Bassa",
+          "Istruttore",
+          "Settore Vela",
+          "17/04/2026",
+          "Completata"
+        ],
+        [
+          "3 Organizzazione",
+          "3.3.2 Formazione",
+          "Raccolta dei dati sui percorsi formativi",
+          "Raccolta dati",
+          "Bassa",
+          "Istruttore",
+          "Servizio Lume",
+          "24/04/2026",
+          "Da avviare"
+        ],
+        [
+          "4 Monitoraggio",
+          "4 Monitoraggio",
+          "Analisi degli esiti del monitoraggio",
+          "Analisi dati",
+          "Alta",
+          "Responsabile",
+          "Unità Nubi",
+          "08/05/2026",
+          "Da avviare"
+        ],
+        [
+          "2 Sottosezioni",
+          "2.2 Performance",
+          "Verifica della bozza degli indicatori",
+          "Verifica",
+          "Media",
+          "Istruttore",
+          "Settore Riva",
+          "15/05/2026",
+          "In attesa"
+        ],
+        [
+          "1 Anagrafica",
+          "1.1 Dati identificativi",
+          "Raccolta dei dati identificativi",
+          "Raccolta dati",
+          "Bassa",
+          "Istruttore",
+          "Segreteria generale",
+          "10/03/2026",
+          "Da avviare"
+        ],
+        [
+          "1 Anagrafica",
+          "1.1 Dati identificativi",
+          "Analisi degli stakeholder",
+          "Analisi dati",
+          "Media",
+          "Istruttore",
+          "Segreteria generale",
+          "13/03/2026",
+          "Da avviare"
+        ],
+        [
+          "2 Contesto e OVPT",
+          "2.1 Valore pubblico territoriale",
+          "Raccolta dati di contesto ISTAT e BES",
+          "Raccolta dati",
+          "Bassa",
+          "Istruttore",
+          "Settore Vela",
+          "18/03/2026",
+          "In lavorazione"
+        ],
+        [
+          "2 Contesto e OVPT",
+          "2.1 Valore pubblico territoriale",
+          "Analisi del contesto",
+          "Analisi dati",
+          "Alta",
+          "Responsabile",
+          "Unità Nubi",
+          "25/03/2026",
+          "Da avviare"
+        ],
+        [
+          "2 Contesto e OVPT",
+          "2.1 Valore pubblico territoriale",
+          "Proposta OVPT",
+          "Proposta contenuti",
+          "Alta",
+          "Responsabile",
+          "Settore Vela",
+          "01/04/2026",
+          "Da avviare"
+        ],
+        [
+          "2 Sottosezioni",
+          "2.2 Performance",
+          "Raccolta della baseline degli indicatori",
+          "Raccolta dati",
+          "Media",
+          "Istruttore",
+          "Settore Riva",
+          "08/04/2026",
+          "In lavorazione"
+        ],
+        [
+          "2 Sottosezioni",
+          "2.2 Performance",
+          "Definizione di obiettivi, indicatori e target",
+          "Proposta contenuti",
+          "Alta",
+          "Responsabile",
+          "Settore Riva",
+          "15/04/2026",
+          "Da avviare"
+        ],
+        [
+          "2 Sottosezioni",
+          "2.3 Rischi e trasparenza",
+          "Raccolta degli esiti del monitoraggio dell'anno precedente",
+          "Raccolta dati",
+          "Media",
+          "Istruttore",
+          "Unità Lume",
+          "22/04/2026",
+          "In lavorazione"
+        ],
+        [
+          "2 Sottosezioni",
+          "2.3 Rischi e trasparenza",
+          "Mappatura dei processi",
+          "Analisi dati",
+          "Media",
+          "Istruttore",
+          "Unità Nubi",
+          "29/04/2026",
+          "Da avviare"
+        ],
+        [
+          "2 Sottosezioni",
+          "2.3 Rischi e trasparenza",
+          "Valutazione del rischio e individuazione delle misure",
+          "Analisi dati",
+          "Alta",
+          "Responsabile",
+          "Unità Lume",
+          "06/05/2026",
+          "Da avviare"
+        ],
+        [
+          "2 Sottosezioni",
+          "2.3 Rischi e trasparenza",
+          "Redazione della tabella della trasparenza",
+          "Redazione bozza",
+          "Media",
+          "Istruttore",
+          "Unità Lume",
+          "13/05/2026",
+          "Da avviare"
+        ],
+        [
+          "3 Organizzazione",
+          "3.1 Organizzazione",
+          "Raccolta dei dati sull’organigramma",
+          "Raccolta dati",
+          "Bassa",
+          "Istruttore",
+          "Settore Vela",
+          "22/05/2026",
+          "Da avviare"
+        ],
+        [
+          "3 Organizzazione",
+          "3.1 Organizzazione",
+          "Proposta di sviluppo organizzativo",
+          "Proposta contenuti",
+          "Alta",
+          "Responsabile",
+          "Settore Riva",
+          "29/05/2026",
+          "Da avviare"
+        ],
+        [
+          "3 Organizzazione",
+          "3.2 Lavoro agile",
+          "Raccolta dei dati sul lavoro agile",
+          "Raccolta dati",
+          "Bassa",
+          "Istruttore",
+          "Unità Nubi",
+          "05/06/2026",
+          "Da avviare"
+        ],
+        [
+          "3 Organizzazione",
+          "3.3.1 Fabbisogno del personale",
+          "Raccolta dei dati su dotazione e cessazioni",
+          "Raccolta dati",
+          "Bassa",
+          "Istruttore",
+          "Servizio Lume",
+          "12/06/2026",
+          "Da avviare"
+        ],
+        [
+          "3 Organizzazione",
+          "3.3.1 Fabbisogno del personale",
+          "Analisi della capacità assunzionale",
+          "Analisi dati",
+          "Alta",
+          "Responsabile",
+          "Settore Riva",
+          "19/06/2026",
+          "Da avviare"
+        ],
+        [
+          "3 Organizzazione",
+          "3.3.1 Fabbisogno del personale",
+          "Proposta dei profili da assumere",
+          "Proposta contenuti",
+          "Alta",
+          "Responsabile",
+          "Settore Riva",
+          "26/06/2026",
+          "Da avviare"
+        ],
+        [
+          "3 Organizzazione",
+          "3.3.2 Formazione",
+          "Analisi del gap di competenze",
+          "Analisi dati",
+          "Media",
+          "Istruttore",
+          "Servizio Lume",
+          "03/07/2026",
+          "Da avviare"
+        ],
+        [
+          "3 Organizzazione",
+          "3.3.2 Formazione",
+          "Redazione del piano formativo",
+          "Redazione bozza",
+          "Media",
+          "Istruttore",
+          "Servizio Lume",
+          "10/07/2026",
+          "Da avviare"
+        ],
+        [
+          "4 Monitoraggio",
+          "4 Monitoraggio",
+          "Proposta di fonti e responsabili",
+          "Proposta contenuti",
+          "Media",
+          "Istruttore",
+          "Unità Nubi",
+          "17/07/2026",
+          "Da avviare"
+        ],
+        [
+          "3 Organizzazione",
+          "3.1 Organizzazione",
+          "Verifica conclusiva della sottosezione",
+          "Verifica",
+          "Alta",
+          "Responsabile",
+          "Settore Riva",
+          "24/07/2026",
+          "Da validare"
+        ],
+        [
+          "4 Monitoraggio",
+          "4 Monitoraggio",
+          "Redazione del calendario dei monitoraggi",
+          "Redazione bozza",
+          "Bassa",
+          "Istruttore",
+          "Unità Nubi",
+          "31/07/2026",
+          "Da avviare"
+        ]
+      ],
+      "form": [
+        "Fase",
+        "Sottosezione PIAO",
+        "Sottofase",
+        "Tipo",
+        "Complessità del dato",
+        "Assegnatario",
+        "Settore",
+        "Scadenza",
+        "Stato"
+      ],
+      "behavior": {
+        "v": 1,
+        "filters": [
+          {
+            "column": 1,
+            "kind": "values"
+          },
+          {
+            "column": 5,
+            "kind": "values"
+          },
+          {
+            "column": 8,
+            "kind": "values"
+          }
+        ],
+        "fields": [
+          {
+            "column": 3,
+            "options": [
+              "Raccolta dati",
+              "Analisi dati",
+              "Proposta contenuti",
+              "Redazione bozza",
+              "Verifica"
+            ]
+          },
+          {
+            "column": 4,
+            "options": [
+              "Bassa",
+              "Media",
+              "Alta"
+            ]
+          },
+          {
+            "column": 5,
+            "options": [
+              "Responsabile",
+              "Istruttore"
+            ]
+          }
+        ]
+      },
+      "statusColumn": 8
     }
   ],
   "layout": "cruscotto",
