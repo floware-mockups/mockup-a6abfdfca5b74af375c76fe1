@@ -339,7 +339,7 @@
     {
       "id": "profili-ruolo-carriere",
       "title": "Profili di ruolo e carriere",
-      "description": "Sottosezione 3.3.2 Formazione. Profili dimostrativi per mappare competenze, percorsi formativi, ore svolte e possibili passi di carriera.",
+      "description": "Sottosezione 3.3.2 Formazione. Profili di ruolo, percorsi formativi, ore svolte e carriere. Per consultare famiglie, profili professionali, schede competenze e raccordo alla programmazione delle assunzioni, vedere «3.3.1 Piano triennale dei fabbisogni – Profili professionali e di ruolo».",
       "metrics": [
         {
           "label": "Profili censiti",
@@ -591,21 +591,17 @@
       ]
     },
     {
-      "id": "sistema-professionale",
-      "title": "Sistema professionale",
-      "description": "Catalogo dimostrativo di famiglie, profili e ruoli, con sintesi delle competenze e raccordi a PIAO e formazione.",
+      "id": "piano-fabbisogni-profili",
+      "title": "3.3.1 Piano triennale dei fabbisogni – Profili professionali e di ruolo",
+      "description": "Catalogo dei profili professionali e dei ruoli a supporto della programmazione delle assunzioni. Schede dimostrative con famiglia, area CCNL, competenze e raccordo alla formazione 3.3.2.",
       "metrics": [
         {
-          "label": "Famiglie",
+          "label": "Famiglie professionali",
           "value": "6"
         },
         {
-          "label": "Profili dimostrativi",
-          "value": "6"
-        },
-        {
-          "label": "Fasi del ciclo individuale",
-          "value": "5"
+          "label": "Profili di ruolo",
+          "value": "15"
         }
       ],
       "columns": [
@@ -614,12 +610,7 @@
         "Profilo professionale",
         "Profilo di ruolo",
         "Scheda competenze",
-        "Collegamento PIAO",
-        "Dipendente e ciclo",
-        "Percorso formativo 3.3.2",
-        "Differenziale stipendiale",
-        "Progressione tra aree",
-        "Incarico EQ"
+        "Collegamento alla programmazione"
       ],
       "rows": [
         [
@@ -627,117 +618,168 @@
           "Amministrativa",
           "Specialista amministrativo",
           "Istruttore procedimenti",
-          "Finalità: servizi corretti e tempestivi; responsabilità, attività e conoscenze amministrative. Trasversali DFP: 16 competenze su 3 livelli da dettagliare.",
-          "PIAO: 3.1 Organizzazione",
-          "Esempio: assessment, gap, piano individuale, verifica, esito di carriera",
-          "Vai al percorso formativo 3.3.2",
-          "Da verificare",
-          "Da verificare",
-          "Da verificare"
+          "Servizi corretti e tempestivi; competenze amministrative e trasversali",
+          "Assunzioni amministrative; raccordo formativo 3.3.2"
         ],
         [
           "Funzioni locali",
           "Economico-finanziaria",
           "Specialista contabile",
           "Istruttore gestione finanziaria",
-          "Finalità: gestione economico-finanziaria; responsabilità, attività, conoscenze contabili e capacità tecniche. Trasversali DFP: 16 competenze su 3 livelli da dettagliare.",
-          "PIAO: 3.1 Organizzazione; 3.3.2 Formazione",
-          "Esempio: assessment, gap, piano individuale, verifica, esito di carriera",
-          "Vai al percorso formativo 3.3.2",
-          "Da verificare",
-          "Da verificare",
-          "Da verificare"
+          "Gestione economico-finanziaria; conoscenze contabili e capacità tecniche",
+          "Assunzioni finanziarie; raccordo formativo 3.3.2"
         ],
         [
           "Funzioni locali",
           "Tecnica",
           "Tecnico dei lavori pubblici",
           "Istruttore tecnico",
-          "Finalità: qualità e sicurezza degli interventi; responsabilità, attività, conoscenze tecniche e capacità operative. Trasversali DFP: 16 competenze su 3 livelli da dettagliare.",
-          "PIAO: 3.1 Organizzazione; 3.3.2 Formazione",
-          "Esempio: assessment, gap, piano individuale, verifica, esito di carriera",
-          "Vai al percorso formativo 3.3.2",
-          "Da verificare",
-          "Da verificare",
-          "Da verificare"
+          "Qualità e sicurezza degli interventi; competenze tecniche e operative",
+          "Assunzioni tecniche; raccordo formativo 3.3.2"
         ],
         [
           "Funzioni locali",
           "Servizi alla persona",
           "Specialista servizi sociali",
           "Assistente sociale coordinatore",
-          "Finalità: interventi e rete territoriale; responsabilità, attività, conoscenze e capacità tecniche. Trasversali DFP: 16 competenze su 3 livelli da dettagliare.",
-          "PIAO: 3.1 Organizzazione; 3.3.2 Formazione",
-          "Esempio: assessment, gap, piano individuale, verifica, esito di carriera",
-          "Vai al percorso formativo 3.3.2",
-          "Da verificare",
-          "Da verificare",
-          "Da verificare"
+          "Interventi e rete territoriale; competenze tecniche e relazionali",
+          "Assunzioni servizi alla persona; raccordo formativo 3.3.2"
         ],
         [
           "Funzioni locali",
           "Vigilanza",
           "Agente di polizia locale",
           "Agente di presidio territoriale",
-          "Finalità: sicurezza e presidio del territorio; responsabilità, attività, conoscenze normative e capacità tecniche. Trasversali DFP: 16 competenze su 3 livelli da dettagliare.",
-          "PIAO: 3.1 Organizzazione; 3.3.2 Formazione",
-          "Esempio: assessment, gap, piano individuale, verifica, esito di carriera",
-          "Vai al percorso formativo 3.3.2",
-          "Da verificare",
-          "Da verificare",
-          "Da verificare"
+          "Sicurezza e presidio del territorio; competenze normative e operative",
+          "Assunzioni vigilanza; raccordo formativo 3.3.2"
         ],
         [
           "Funzioni locali",
           "Digitale",
           "Specialista servizi digitali",
           "Referente transizione digitale",
-          "Finalità: servizi digitali accessibili e sicuri; responsabilità, attività, conoscenze e capacità tecniche. Trasversali DFP: 16 competenze su 3 livelli da dettagliare.",
-          "PIAO: 3.1 Organizzazione; 3.3.2 Formazione",
-          "Esempio: assessment, gap, piano individuale, verifica, esito di carriera",
-          "Vai al percorso formativo 3.3.2",
-          "Da verificare",
-          "Da verificare",
-          "Da verificare"
+          "Servizi accessibili e sicuri; competenze digitali e di innovazione",
+          "Assunzioni digitali; raccordo formativo 3.3.2"
+        ],
+        [
+          "Funzioni locali",
+          "Direzione",
+          "Responsabile di settore",
+          "R01 Responsabile di settore",
+          "Leadership L3; pianificazione L3",
+          "Fabbisogno direzionale; percorso Governance e gestione team"
+        ],
+        [
+          "Funzioni locali",
+          "Controllo e integrità",
+          "Referente anticorruzione",
+          "R02 Referente anticorruzione",
+          "Etica pubblica L3; analisi del rischio L2",
+          "Fabbisogno controllo; percorso Prevenzione della corruzione"
+        ],
+        [
+          "Funzioni locali",
+          "Amministrativa",
+          "Specialista contratti",
+          "R03 Contratti pubblici",
+          "Negoziazione L2; precisione L3",
+          "Fabbisogno contratti; percorso Affidamenti e contratti"
+        ],
+        [
+          "Funzioni locali",
+          "Pianificazione e controllo",
+          "Responsabile performance",
+          "R04 Performance",
+          "Orientamento ai risultati L3; analisi L2",
+          "Fabbisogno performance; percorso Indicatori e misurazione"
+        ],
+        [
+          "Funzioni locali",
+          "Amministrativa",
+          "Specialista risorse umane",
+          "R05 Risorse umane",
+          "Ascolto L2; collaborazione L3",
+          "Fabbisogno personale; percorso Gestione del personale"
+        ],
+        [
+          "Funzioni locali",
+          "Sviluppo organizzativo",
+          "Coordinatore formazione",
+          "R06 Referente formazione",
+          "Facilitazione L3; comunicazione L2",
+          "Fabbisogno formazione; percorso Analisi dei fabbisogni"
+        ],
+        [
+          "Funzioni locali",
+          "Economico-finanziaria",
+          "Responsabile finanziario",
+          "R07 Bilancio",
+          "Precisione L3; problem solving L2",
+          "Fabbisogno finanziario; percorso Bilancio e programmazione"
+        ],
+        [
+          "Funzioni locali",
+          "Amministrativa",
+          "Coordinatore documentale",
+          "R08 Documentale",
+          "Organizzazione L3; attenzione al dettaglio L3",
+          "Fabbisogno documentale; percorso Gestione documentale"
+        ],
+        [
+          "Funzioni locali",
+          "Digitale e innovazione",
+          "Responsabile transizione digitale",
+          "R09 Transizione digitale",
+          "Innovazione L3; lavoro in rete L2",
+          "Fabbisogno digitale; percorso Servizi digitali e sicurezza"
+        ],
+        [
+          "Funzioni locali",
+          "Tecnica e servizi",
+          "Responsabile sportello unico",
+          "R10 SUE/SUAP",
+          "Orientamento all'utenza L3; gestione dei tempi L2",
+          "Fabbisogno tecnico; percorso Procedimenti edilizi e produttivi"
+        ],
+        [
+          "Funzioni locali",
+          "Servizi alla persona",
+          "Coordinatore dei servizi sociali",
+          "R11 Servizi sociali",
+          "Empatia L3; collaborazione L3",
+          "Fabbisogno sociale; percorso Interventi e rete territoriale"
+        ],
+        [
+          "Funzioni locali",
+          "Tecnica e operativa",
+          "Capo reparto",
+          "R12 Capo squadra",
+          "Coordinamento L2; sicurezza L3",
+          "Fabbisogno operativo; percorso Sicurezza e coordinamento"
+        ],
+        [
+          "Funzioni locali",
+          "Vigilanza",
+          "Comandante di Polizia locale",
+          "R13 Coordinatore della Polizia locale",
+          "Coordinamento L3; gestione operativa L3",
+          "Fabbisogno vigilanza; percorso Coordinamento e leadership"
         ],
         [
           "Funzioni locali",
           "Vigilanza",
           "Coordinatore della Polizia locale",
-          "R13 Coordinatore della Polizia locale",
-          "Coordinamento del personale, presidio del territorio e gestione operativa; competenze di leadership L3.",
-          "PIAO: 3.1 Organizzazione; 3.3.2 Formazione",
-          "Esempio: assessment, gap, piano individuale, verifica, esito di carriera",
-          "Vai al percorso formativo 3.3.2",
-          "Da verificare",
-          "Da verificare",
-          "Da verificare"
-        ],
-        [
-          "Funzioni locali",
-          "Vigilanza",
-          "Agente di Polizia locale",
           "R14 Agente di Polizia locale",
-          "Presidio territoriale, sicurezza stradale e rapporto con l'utenza; competenze operative e comunicative.",
-          "PIAO: 3.1 Organizzazione; 3.3.2 Formazione",
-          "Esempio: assessment, gap, piano individuale, verifica, esito di carriera",
-          "Vai al percorso formativo 3.3.2",
-          "Da verificare",
-          "Da verificare",
-          "Da verificare"
+          "Presidio territoriale L2; comunicazione L2",
+          "Fabbisogno vigilanza; percorso Polizia di prossimità"
         ],
         [
           "Funzioni locali",
           "Amministrativa e servizi demografici",
-          "Istruttore dei servizi demografici",
+          "Specialista dei servizi demografici",
           "R15 Istruttore dei servizi demografici",
-          "Gestione degli atti e dei procedimenti demografici, con attenzione alla correttezza e all'orientamento all'utenza.",
-          "PIAO: 3.1 Organizzazione; 3.3.2 Formazione",
-          "Esempio: assessment, gap, piano individuale, verifica, esito di carriera",
-          "Vai al percorso formativo 3.3.2",
-          "Da verificare",
-          "Da verificare",
-          "Da verificare"
+          "Orientamento all'utenza L3; precisione L3",
+          "Fabbisogno demografico; percorso Servizi demografici e atti"
         ]
       ],
       "form": [
@@ -746,18 +788,14 @@
         "Profilo professionale",
         "Profilo di ruolo",
         "Scheda competenze",
-        "Collegamento PIAO",
-        "Dipendente e ciclo",
-        "Percorso formativo 3.3.2",
-        "Differenziale stipendiale",
-        "Progressione tra aree",
-        "Incarico EQ"
+        "Collegamento alla programmazione"
       ]
     }
   ],
   "layout": "cruscotto",
   "theme": {
-    "palette": "blu-notte",
+    "palette": "verde-istituzionale",
     "fonts": "istituzionale"
-  }
+  },
+  "navigation": "side"
 }
