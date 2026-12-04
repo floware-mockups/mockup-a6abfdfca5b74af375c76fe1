@@ -352,6 +352,18 @@
         {
           "label": "Gap aperti",
           "value": "19"
+        },
+        {
+          "label": "Differenziale stipendiale",
+          "value": "40 ore certificate ogni anno"
+        },
+        {
+          "label": "Progressione tra aree",
+          "value": "120 ore nel triennio; 40 sul ruolo di arrivo"
+        },
+        {
+          "label": "Incarico EQ",
+          "value": "Leadership 24 ore; Guida del gruppo L3"
         }
       ],
       "columns": [
@@ -362,7 +374,10 @@
         "Percorso formativo e ore",
         "Ore svolte su 40",
         "Gap aperti",
-        "Passo di carriera"
+        "Passo di carriera",
+        "Differenziale stipendiale",
+        "Progressione tra aree",
+        "Incarico EQ"
       ],
       "rows": [
         [
@@ -373,7 +388,10 @@
           "Governance e gestione team · 24 ore",
           "32",
           "1",
-          "Direttore di area"
+          "Direttore di area",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
         ],
         [
           "R02 Referente anticorruzione",
@@ -383,7 +401,10 @@
           "Prevenzione della corruzione · 20 ore",
           "28",
           "2",
-          "Responsabile prevenzione e trasparenza"
+          "Responsabile prevenzione e trasparenza",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
         ],
         [
           "R03 Contratti pubblici",
@@ -393,7 +414,10 @@
           "Affidamenti e contratti · 24 ore",
           "36",
           "1",
-          "Specialista contratti"
+          "Specialista contratti",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
         ],
         [
           "R04 Performance",
@@ -403,7 +427,10 @@
           "Indicatori e misurazione della performance · 20 ore",
           "24",
           "2",
-          "Responsabile performance"
+          "Responsabile performance",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
         ],
         [
           "R05 Risorse umane",
@@ -413,7 +440,10 @@
           "Gestione del personale e relazioni sindacali · 20 ore",
           "30",
           "1",
-          "Specialista risorse umane"
+          "Specialista risorse umane",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
         ],
         [
           "R06 Referente formazione",
@@ -423,7 +453,10 @@
           "Analisi dei fabbisogni e progettazione formativa · 16 ore",
           "26",
           "1",
-          "Coordinatore formazione"
+          "Coordinatore formazione",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
         ],
         [
           "R07 Bilancio",
@@ -433,7 +466,10 @@
           "Bilancio armonizzato e programmazione · 24 ore",
           "34",
           "1",
-          "Responsabile finanziario"
+          "Responsabile finanziario",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
         ],
         [
           "R08 Documentale",
@@ -443,7 +479,10 @@
           "Gestione documentale e conservazione · 16 ore",
           "22",
           "2",
-          "Coordinatore documentale"
+          "Coordinatore documentale",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
         ],
         [
           "R09 Transizione digitale",
@@ -453,7 +492,10 @@
           "Servizi digitali e sicurezza informatica · 24 ore",
           "30",
           "2",
-          "Responsabile transizione digitale"
+          "Responsabile transizione digitale",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
         ],
         [
           "R10 SUE/SUAP",
@@ -463,7 +505,10 @@
           "Procedimenti edilizi e attività produttive · 20 ore",
           "18",
           "2",
-          "Responsabile sportello unico"
+          "Responsabile sportello unico",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
         ],
         [
           "R11 Servizi sociali",
@@ -473,7 +518,10 @@
           "Progettazione degli interventi e rete territoriale · 24 ore",
           "28",
           "2",
-          "Coordinatore dei servizi sociali"
+          "Coordinatore dei servizi sociali",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
         ],
         [
           "R12 Capo squadra",
@@ -483,7 +531,49 @@
           "Sicurezza operativa e coordinamento attività · 16 ore",
           "20",
           "2",
-          "Capo reparto"
+          "Capo reparto",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
+        ],
+        [
+          "R13 Coordinatore della Polizia locale",
+          "Vigilanza",
+          "Funzioni locali",
+          "Coordinamento L3; gestione operativa L3",
+          "Coordinamento e leadership · 40 ore",
+          "36",
+          "1",
+          "Comandante di Polizia locale",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
+        ],
+        [
+          "R14 Agente di Polizia locale",
+          "Vigilanza",
+          "Funzioni locali",
+          "Presidio territoriale L2; comunicazione L2",
+          "Polizia di prossimità e sicurezza stradale · 40 ore",
+          "32",
+          "2",
+          "Coordinatore della Polizia locale",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
+        ],
+        [
+          "R15 Istruttore dei servizi demografici",
+          "Amministrativa e servizi demografici",
+          "Funzioni locali",
+          "Orientamento all'utenza L3; precisione L3",
+          "Servizi demografici e gestione degli atti · 40 ore",
+          "40",
+          "0",
+          "Specialista dei servizi demografici",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
         ]
       ],
       "form": [
@@ -494,7 +584,10 @@
         "Percorso formativo e ore",
         "Ore svolte su 40",
         "Gap aperti",
-        "Passo di carriera"
+        "Passo di carriera",
+        "Differenziale stipendiale",
+        "Progressione tra aree",
+        "Incarico EQ"
       ]
     },
     {
@@ -523,7 +616,10 @@
         "Scheda competenze",
         "Collegamento PIAO",
         "Dipendente e ciclo",
-        "Percorso formativo 3.3.2"
+        "Percorso formativo 3.3.2",
+        "Differenziale stipendiale",
+        "Progressione tra aree",
+        "Incarico EQ"
       ],
       "rows": [
         [
@@ -534,7 +630,10 @@
           "Finalità: servizi corretti e tempestivi; responsabilità, attività e conoscenze amministrative. Trasversali DFP: 16 competenze su 3 livelli da dettagliare.",
           "PIAO: 3.1 Organizzazione",
           "Esempio: assessment, gap, piano individuale, verifica, esito di carriera",
-          "Vai al percorso formativo 3.3.2"
+          "Vai al percorso formativo 3.3.2",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
         ],
         [
           "Funzioni locali",
@@ -544,7 +643,10 @@
           "Finalità: gestione economico-finanziaria; responsabilità, attività, conoscenze contabili e capacità tecniche. Trasversali DFP: 16 competenze su 3 livelli da dettagliare.",
           "PIAO: 3.1 Organizzazione; 3.3.2 Formazione",
           "Esempio: assessment, gap, piano individuale, verifica, esito di carriera",
-          "Vai al percorso formativo 3.3.2"
+          "Vai al percorso formativo 3.3.2",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
         ],
         [
           "Funzioni locali",
@@ -554,7 +656,10 @@
           "Finalità: qualità e sicurezza degli interventi; responsabilità, attività, conoscenze tecniche e capacità operative. Trasversali DFP: 16 competenze su 3 livelli da dettagliare.",
           "PIAO: 3.1 Organizzazione; 3.3.2 Formazione",
           "Esempio: assessment, gap, piano individuale, verifica, esito di carriera",
-          "Vai al percorso formativo 3.3.2"
+          "Vai al percorso formativo 3.3.2",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
         ],
         [
           "Funzioni locali",
@@ -564,7 +669,10 @@
           "Finalità: interventi e rete territoriale; responsabilità, attività, conoscenze e capacità tecniche. Trasversali DFP: 16 competenze su 3 livelli da dettagliare.",
           "PIAO: 3.1 Organizzazione; 3.3.2 Formazione",
           "Esempio: assessment, gap, piano individuale, verifica, esito di carriera",
-          "Vai al percorso formativo 3.3.2"
+          "Vai al percorso formativo 3.3.2",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
         ],
         [
           "Funzioni locali",
@@ -574,7 +682,10 @@
           "Finalità: sicurezza e presidio del territorio; responsabilità, attività, conoscenze normative e capacità tecniche. Trasversali DFP: 16 competenze su 3 livelli da dettagliare.",
           "PIAO: 3.1 Organizzazione; 3.3.2 Formazione",
           "Esempio: assessment, gap, piano individuale, verifica, esito di carriera",
-          "Vai al percorso formativo 3.3.2"
+          "Vai al percorso formativo 3.3.2",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
         ],
         [
           "Funzioni locali",
@@ -584,7 +695,49 @@
           "Finalità: servizi digitali accessibili e sicuri; responsabilità, attività, conoscenze e capacità tecniche. Trasversali DFP: 16 competenze su 3 livelli da dettagliare.",
           "PIAO: 3.1 Organizzazione; 3.3.2 Formazione",
           "Esempio: assessment, gap, piano individuale, verifica, esito di carriera",
-          "Vai al percorso formativo 3.3.2"
+          "Vai al percorso formativo 3.3.2",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
+        ],
+        [
+          "Funzioni locali",
+          "Vigilanza",
+          "Coordinatore della Polizia locale",
+          "R13 Coordinatore della Polizia locale",
+          "Coordinamento del personale, presidio del territorio e gestione operativa; competenze di leadership L3.",
+          "PIAO: 3.1 Organizzazione; 3.3.2 Formazione",
+          "Esempio: assessment, gap, piano individuale, verifica, esito di carriera",
+          "Vai al percorso formativo 3.3.2",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
+        ],
+        [
+          "Funzioni locali",
+          "Vigilanza",
+          "Agente di Polizia locale",
+          "R14 Agente di Polizia locale",
+          "Presidio territoriale, sicurezza stradale e rapporto con l'utenza; competenze operative e comunicative.",
+          "PIAO: 3.1 Organizzazione; 3.3.2 Formazione",
+          "Esempio: assessment, gap, piano individuale, verifica, esito di carriera",
+          "Vai al percorso formativo 3.3.2",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
+        ],
+        [
+          "Funzioni locali",
+          "Amministrativa e servizi demografici",
+          "Istruttore dei servizi demografici",
+          "R15 Istruttore dei servizi demografici",
+          "Gestione degli atti e dei procedimenti demografici, con attenzione alla correttezza e all'orientamento all'utenza.",
+          "PIAO: 3.1 Organizzazione; 3.3.2 Formazione",
+          "Esempio: assessment, gap, piano individuale, verifica, esito di carriera",
+          "Vai al percorso formativo 3.3.2",
+          "Da verificare",
+          "Da verificare",
+          "Da verificare"
         ]
       ],
       "form": [
@@ -595,7 +748,10 @@
         "Scheda competenze",
         "Collegamento PIAO",
         "Dipendente e ciclo",
-        "Percorso formativo 3.3.2"
+        "Percorso formativo 3.3.2",
+        "Differenziale stipendiale",
+        "Progressione tra aree",
+        "Incarico EQ"
       ]
     }
   ],
