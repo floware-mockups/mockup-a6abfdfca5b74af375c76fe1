@@ -1,0 +1,345 @@
+{
+  "title": "Cabina di regia per il ciclo PIAO",
+  "description": "Spazio interno per coordinare redazione, verifiche, monitoraggio e aggiornamento annuale del PIAO, con tracciamento per fase e sottosezione. Dati dimostrativi inventati.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "cruscotto-ciclo",
+      "title": "Cruscotto del ciclo",
+      "description": "Avanzamento della redazione e dei controlli, con scadenze e richieste di dati da gestire.",
+      "metrics": [
+        {
+          "label": "Sottosezioni in lavorazione",
+          "value": "5"
+        },
+        {
+          "label": "Fasi completate",
+          "value": "2 / 7"
+        },
+        {
+          "label": "Richieste in ritardo",
+          "value": "3"
+        },
+        {
+          "label": "Verifiche da integrare",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Sottosezione",
+        "Fase",
+        "Stato",
+        "Responsabile"
+      ],
+      "rows": [
+        [
+          "2.1 Valore pubblico territoriale",
+          "Contesto e OVPT",
+          "In lavorazione",
+          "Integration Team Lumo"
+        ],
+        [
+          "2.2 Performance",
+          "Redazione",
+          "Da avviare",
+          "Settore Vela"
+        ],
+        [
+          "2.3 Rischi e trasparenza",
+          "Verifica",
+          "Da integrare",
+          "Unità Nubi"
+        ],
+        [
+          "3.1 Organizzazione",
+          "Redazione",
+          "In lavorazione",
+          "Settore Riva"
+        ],
+        [
+          "3.3.2 Formazione",
+          "Raccolta dati",
+          "In attesa",
+          "Servizio Lume"
+        ],
+        [
+          "4 Monitoraggio",
+          "Pianificazione",
+          "Completata",
+          "Integration Team Lumo"
+        ]
+      ],
+      "form": [
+        "Sottosezione",
+        "Fase",
+        "Stato",
+        "Responsabile"
+      ]
+    },
+    {
+      "id": "fasi-cronoprogramma",
+      "title": "Fasi e cronoprogramma",
+      "description": "Pianificazione delle attività dalla nomina del gruppo di lavoro fino al monitoraggio annuale.",
+      "metrics": [
+        {
+          "label": "Fasi pianificate",
+          "value": "7"
+        },
+        {
+          "label": "Attività con scadenza vicina",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Fase",
+        "Data",
+        "Attività",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "0 Avvio",
+          "02/02/2026",
+          "Nomina Integration Team e checklist documenti",
+          "Completata"
+        ],
+        [
+          "1 Anagrafica",
+          "10/02/2026",
+          "Raccordo con DUP e schede di sezione",
+          "Completata"
+        ],
+        [
+          "2 Contesto e OVPT",
+          "18/02/2026",
+          "Contesto territoriale e obiettivi",
+          "In lavorazione"
+        ],
+        [
+          "3 Processi",
+          "02/03/2026",
+          "Mappatura unica e integrata",
+          "Da avviare"
+        ],
+        [
+          "4 Sottosezioni",
+          "16/03/2026",
+          "Bozze e verifiche",
+          "Da avviare"
+        ],
+        [
+          "5 Consolidamento",
+          "20/04/2026",
+          "Pareri e proposta di approvazione",
+          "Da avviare"
+        ]
+      ],
+      "form": [
+        "Fase",
+        "Data",
+        "Attività",
+        "Stato"
+      ]
+    },
+    {
+      "id": "schede-sottosezioni",
+      "title": "Schede delle sottosezioni",
+      "description": "Gestione delle schede generali e funzionali, con rinvii, indicatori e verifiche di completezza.",
+      "metrics": [
+        {
+          "label": "Schede censite",
+          "value": "12"
+        },
+        {
+          "label": "Bozze da revisionare",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Sottosezione",
+        "Scheda",
+        "Responsabile",
+        "Verifica"
+      ],
+      "rows": [
+        [
+          "1.1 Chi siamo",
+          "Parte generale",
+          "Integration Team Lumo",
+          "Rinvio da controllare"
+        ],
+        [
+          "1.2 Cosa facciamo",
+          "Parte funzionale",
+          "Settore Vela",
+          "Da avviare"
+        ],
+        [
+          "2.1 Valore pubblico territoriale",
+          "Parte generale",
+          "Unità Nubi",
+          "In revisione"
+        ],
+        [
+          "2.2 Performance",
+          "Parte funzionale",
+          "Settore Riva",
+          "Indicatori da completare"
+        ],
+        [
+          "2.3 Rischi e trasparenza",
+          "Parte generale",
+          "Unità Lume",
+          "Schema da verificare"
+        ],
+        [
+          "3.3.2 Formazione",
+          "Parte funzionale",
+          "Servizio Vela",
+          "Rinvio da controllare"
+        ]
+      ],
+      "form": [
+        "Sottosezione",
+        "Scheda",
+        "Responsabile",
+        "Verifica"
+      ]
+    },
+    {
+      "id": "richieste-dati",
+      "title": "Richieste di dati",
+      "description": "Tracciamento delle richieste inviate alle unità organizzative e dei riscontri necessari per completare le schede.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "6"
+        },
+        {
+          "label": "Risposte ricevute",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Richiesta",
+        "Unità organizzativa",
+        "Data invio",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Indicatori e baseline",
+          "Settore Vela",
+          "05/02/2026",
+          "Ricevuta"
+        ],
+        [
+          "Esiti monitoraggi precedenti",
+          "Unità Nubi",
+          "06/02/2026",
+          "Sollecitata"
+        ],
+        [
+          "Dotazione organica",
+          "Servizio Lume",
+          "08/02/2026",
+          "Inviata"
+        ],
+        [
+          "Flussi di trasparenza",
+          "Settore Riva",
+          "09/02/2026",
+          "Ricevuta"
+        ],
+        [
+          "Mappatura processi",
+          "Unità Vela",
+          "11/02/2026",
+          "Sollecitata"
+        ],
+        [
+          "Piano formativo",
+          "Servizio Nubi",
+          "12/02/2026",
+          "Inviata"
+        ]
+      ],
+      "form": [
+        "Richiesta",
+        "Unità organizzativa",
+        "Data invio",
+        "Stato"
+      ]
+    },
+    {
+      "id": "monitoraggio-annuale",
+      "title": "Monitoraggio e aggiornamento",
+      "description": "Piano di monitoraggio, rilevazioni intermedie e decisione annuale di conferma o aggiornamento per sottosezione.",
+      "metrics": [
+        {
+          "label": "Rilevazioni pianificate",
+          "value": "8"
+        },
+        {
+          "label": "Schede con esito intermedio",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Sottosezione",
+        "Data rilevazione",
+        "Esito",
+        "Decisione annuale"
+      ],
+      "rows": [
+        [
+          "2.1 Valore pubblico territoriale",
+          "30/06/2026",
+          "Verde",
+          "Conferma da valutare"
+        ],
+        [
+          "2.2 Performance",
+          "30/06/2026",
+          "Giallo",
+          "Aggiorna da valutare"
+        ],
+        [
+          "2.3 Rischi e trasparenza",
+          "30/06/2026",
+          "Giallo",
+          "Aggiorna da valutare"
+        ],
+        [
+          "3.1 Organizzazione",
+          "30/06/2026",
+          "Verde",
+          "Conferma da valutare"
+        ],
+        [
+          "3.3.1 Fabbisogno del personale",
+          "30/06/2026",
+          "Rosso",
+          "Aggiorna da valutare"
+        ],
+        [
+          "3.3.2 Formazione",
+          "30/06/2026",
+          "Verde",
+          "Conferma da valutare"
+        ]
+      ],
+      "form": [
+        "Sottosezione",
+        "Data rilevazione",
+        "Esito",
+        "Decisione annuale"
+      ]
+    }
+  ],
+  "layout": "cruscotto",
+  "theme": {
+    "palette": "blu-notte",
+    "fonts": "istituzionale"
+  }
+}
